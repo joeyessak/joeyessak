@@ -68,14 +68,6 @@
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joeyessak&theme=tokyo-night&hide_border=true" width="100%"/>
-</p>
-
----
-
 ## Let's Connect
 
 <p align="center">
