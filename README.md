@@ -85,9 +85,6 @@
 <a href="https://www.linkedin.com/in/joeyessak" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:joey.essak@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:1e3a8a&height=100&section=footer" width="100%"/>
